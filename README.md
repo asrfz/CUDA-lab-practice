@@ -151,10 +151,3 @@ cuBLAS kernels include hardware-specific optimizations far beyond this education
 - benchmark end-to-end transfer + compute latency,
 - use Nsight Systems to analyze host/device scheduling.
 
-## Resume-ready description
-
-After running and profiling it yourself, a truthful resume bullet could look like:
-
-> Implemented and profiled CUDA matrix-multiplication kernels in C++, optimizing global-memory access through shared-memory tiling and benchmarking throughput against cuBLAS and PyTorch GPU baselines.
-
-Add a measured speedup or throughput number only after reproducing it on hardware you actually ran.
